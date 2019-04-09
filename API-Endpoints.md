@@ -1,5 +1,5 @@
 ### We have some Swagger docs
-http://{our_site_url}/docs
+[https://cmput404w19-web-project.herokuapp.com/docs/](https://cmput404w19-web-project.herokuapp.com/docs/)
 Some endpoints are duplicated to allow for trailing slashes to be handled
 ***
 
