@@ -1,6 +1,6 @@
 ### We have some Swagger docs
-[https://cmput404w19-web-project.herokuapp.com/docs/](https://cmput404w19-web-project.herokuapp.com/docs/)
-Some endpoints are duplicated to allow for trailing slashes to be handled
+[https://cmput404w19-web-project.herokuapp.com/docs/](https://cmput404w19-web-project.herokuapp.com/docs/)<br/>
+Some endpoints are duplicated to allow for trailing slashes to be handled, also there are some internal endpoints reflected there, this is more of a quick reference that can be used with the example below being more official
 ***
 
 ## Documentation is also here
